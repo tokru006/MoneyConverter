@@ -37,28 +37,53 @@ async function loadCurrencies() {
     }
 }
 
-convertButton.addEventListener('click', () => {
-    const rawValue = amountInput.value;
-
-    const amount = parseFloat(rawValue);
+async function convertCurrency() {
+    const amount = parseFloat(amountInput.value);
 
     if (isNaN(amount) || amount <= 0) {
         alert("Please enter a valid amount.");
         return;
     }
 
-    //TODO calculate with the currency
+    const base = firstCurrencySelect.value;
+    const quote = secondCurrencySelect.value;
 
-    //edit the converted amount
-    convertedAmount.textContent = amount;
+    const formatter = new Intl.NumberFormat("en-US", {
+        style: "currency",
+        currency: quote,
+    });
 
-    console.log("Amount to convert:", amount);
-});
+    //if base and quote currency is equal
+    if (base === quote) {
+        convertedAmount.textContent = formatter.format(amount);
+        return;
+    }
+
+    try {
+        const res = await fetch(`${api}/v2/rate/${base.toLowerCase()}/${quote.toLowerCase()}`);
+
+        if (!res.ok) {
+            const errData = await res.json();
+            throw new Error(errData.message || `Error ${res.status}`);
+        }
+
+        const data = await res.json();
+        const total = amount * data.rate;
+
+        convertedAmount.textContent = formatter.format(total);
+    } catch  (error) {
+        console.error("Converting error:", error);
+        convertedAmount.textContent = "Not available";
+    }
+}
+
+convertButton.addEventListener("click", convertCurrency);
 
 function swapCurrencies() {
     const temp = firstCurrencySelect.value;
     firstCurrencySelect.value = secondCurrencySelect.value;
     secondCurrencySelect.value = temp;
+    convertCurrency();
 }
 
 swapButton.addEventListener('click', () => {
