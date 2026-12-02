@@ -4,6 +4,8 @@ const amountInput = document.getElementById('amount-input');
 const convertButton = document.getElementById('convert-button');
 const convertedAmount = document.getElementById('converted-amount');
 
+const swapButton = document.getElementById('swap-button');
+
 const firstCurrencySelect = document.getElementById('first-currency');
 const secondCurrencySelect = document.getElementById('second-currency');
 
@@ -53,6 +55,14 @@ convertButton.addEventListener('click', () => {
     console.log("Amount to convert:", amount);
 });
 
+function swapCurrencies() {
+    const temp = firstCurrencySelect.value;
+    firstCurrencySelect.value = secondCurrencySelect.value;
+    secondCurrencySelect.value = temp;
+}
 
+swapButton.addEventListener('click', () => {
+    swapCurrencies();
+});
 
 loadCurrencies();
