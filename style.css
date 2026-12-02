@@ -48,6 +48,10 @@ h5 {
     box-sizing: border-box;
     border-radius: 8px;
     width: 100%;
+    padding: 1.8%;
+    margin-top: 0;
+
+    font-size: larger;
 }
 
 .currency-select {
@@ -71,10 +75,14 @@ h5 {
 
 #first-currency {
     width: 100%;
+    
+    padding: 1.8%;
 }
 
 #swap-button {
-    
+    padding: 1%;
+
+    border-radius: 12px;
 }
 
 .to-currency {
@@ -86,6 +94,8 @@ h5 {
 
 #second-currency {
     width: 100%;
+
+    padding: 1.8%;
 }
 
 #convert-button {
@@ -101,4 +111,17 @@ h5 {
     margin-left: 5%;
     margin-right: 5%;
     border-radius: 8px;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
 }
