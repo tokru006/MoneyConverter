@@ -1,5 +1,11 @@
+* {
+    font-family: 'Segoe UI', Roboto, -apple-system, sans-serif;
+    margin-bottom: 2%;
+    margin-top: 2%;
+}
+
 body {
-    background-color: aliceblue;
+    background-color: white;
 }
 
 h1 {
@@ -8,4 +14,91 @@ h1 {
 
 h2 {
     text-align: center;
+}
+
+/*for the converted amount*/
+h3 {
+    color: red;
+}
+
+h5 {
+    font-size: small;
+    font-weight: normal;
+}
+
+
+.converter-box {
+    background-color: aliceblue;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+
+.amount-select {
+    background-color: lightcoral;
+
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+#amount-input {
+    box-sizing: border-box;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.currency-select {
+    background-color: lightblue;
+
+    margin-left: 5%;
+    margin-right: 5%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.from-currency {
+    background-color: aqua;
+
+    flex-direction: column;
+    width: 40%;
+}
+
+#first-currency {
+    width: 100%;
+}
+
+#switch-button {
+    
+}
+
+.to-currency {
+    background-color: pink;
+
+    flex-direction: column;
+    width: 40%;
+}
+
+#second-currency {
+    width: 100%;
+}
+
+#convert-button {
+    margin-left: 5%;
+    margin-right: 5%;
+    border-radius: 8px;
+    padding: 1.8%;
+}
+
+.converted-amount {
+    background-color: lightgreen;
+
+    margin-left: 5%;
+    margin-right: 5%;
+    border-radius: 8px;
 }

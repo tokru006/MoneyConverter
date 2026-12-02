@@ -12,23 +12,41 @@
     <h2>Real-time currency exchange rates</h2>
 
     <div class="converter-box">
-        <h5>Amount</h5>
-        <input id="amount"t ype="number" min="0">
+        <section class="amount-select">
+            <h5>Amount</h5>
+            <input id="amount-input"type="number" min="0">
+        </section>
 
-        <h5>From</h5>
-        <h5>To</h5>
+        <section class="currency-select">
+            <div class="from-currency">
+                <h5>From</h5>
+                <select id="first-currency" name="first-currency">
+                    <option value="test1">TEST1</option>
+                    <option value="test2">TEST2</option>
+                    <option value="test3" selected>TEST3</option>
+                </select>
+            </div>
+        
+            <form onsubmit="">
+                <button id="switch-button">↔</button>
+            </form>
 
-        <label for="first-currency">Currency</label>
-        <select id="first-currency" name="first-currency">
-            <option value="test1">TEST1</option>
-            <option value="test2">TEST2</option>
-            <option value="test3" selected>TEST3</option>
-        </select>
+            <div class="to-currency">
+                <h5>To</h5>
+                <select id="second-currency" name="second-currency">
+                    <option value="test1" selected>TEST1</option>
+                    <option value="test2">TEST2</option>
+                    <option value="test3">TEST3</option>
+                </select>
+            </div>
+        </section>
 
+        <button id="convert-button">Convert</button>
 
-        <form onsubmit="">
-            <input id="switch-button" type="button">
-        </form>
+        <section class="converted-amount">
+            <h5>Converted Amount</h5>
+            <h3>Test Amount</h3>
+        </section>
 
     </div>
 </body>
