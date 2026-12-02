@@ -20,24 +20,16 @@
         <section class="currency-select">
             <div class="from-currency">
                 <h5>From</h5>
-                <select id="first-currency" name="first-currency">
-                    <option value="test1">TEST1</option>
-                    <option value="test2">TEST2</option>
-                    <option value="test3" selected>TEST3</option>
-                </select>
+                <select id="first-currency" name="first-currency"></select>
             </div>
         
             <form onsubmit="">
-                <button id="switch-button">↔</button>
+                <button id="swap-button">↔</button>
             </form>
 
             <div class="to-currency">
                 <h5>To</h5>
-                <select id="second-currency" name="second-currency">
-                    <option value="test1" selected>TEST1</option>
-                    <option value="test2">TEST2</option>
-                    <option value="test3">TEST3</option>
-                </select>
+                <select id="second-currency" name="second-currency"></select>
             </div>
         </section>
 
@@ -45,7 +37,7 @@
 
         <section class="converted-amount">
             <h5>Converted Amount</h5>
-            <h3>Test Amount</h3>
+            <h3 id="converted-amount">Test Amount</h3>
         </section>
 
     </div>
