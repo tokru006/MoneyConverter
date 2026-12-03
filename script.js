@@ -2,7 +2,7 @@ const api = "https://api.frankfurter.dev"
 
 const amountInput = document.getElementById('amount-input');
 const convertButton = document.getElementById('convert-button');
-const convertedAmount = document.getElementById('converted-amount');
+const convertedAmount = document.getElementById('converted-amount-h');
 
 const swapButton = document.getElementById('swap-button');
 

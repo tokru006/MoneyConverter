@@ -5,7 +5,7 @@
 }
 
 body {
-    background-color: white;
+    background-color: aliceblue;
 }
 
 h1 {
@@ -14,21 +14,19 @@ h1 {
 
 h2 {
     text-align: center;
-}
-
-/*for the converted amount*/
-h3 {
-    color: red;
+    font-size: large;
+    color: rgb(83, 83, 83);
 }
 
 h5 {
     font-size: small;
     font-weight: normal;
+    color: gray;
 }
 
 
 .converter-box {
-    background-color: aliceblue;
+    background-color: rgb(207, 234, 255);
     border-radius: 8px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
     display: flex;
@@ -38,7 +36,7 @@ h5 {
 }
 
 .amount-select {
-    background-color: lightcoral;
+    /*background-color: lightcoral;*/
 
     margin-left: 5%;
     margin-right: 5%;
@@ -52,10 +50,13 @@ h5 {
     margin-top: 0;
 
     font-size: larger;
+
+    background-color: rgba(113, 160, 247, 0.74);
+    color: rgba(0, 0, 0, 0.719);
 }
 
 .currency-select {
-    background-color: lightblue;
+    /*background-color: lightblue;*/
 
     margin-left: 5%;
     margin-right: 5%;
@@ -67,7 +68,7 @@ h5 {
 }
 
 .from-currency {
-    background-color: aqua;
+    /*background-color: aqua;*/
 
     flex-direction: column;
     width: 40%;
@@ -77,16 +78,23 @@ h5 {
     width: 100%;
     
     padding: 1.8%;
+
+    background-color: rgba(113, 160, 247, 0.74);
+    color: rgba(0, 0, 0, 0.719);
 }
 
 #swap-button {
     padding: 1%;
 
     border-radius: 12px;
+    margin-top: 5%;
+
+    background-color: rgba(113, 160, 247, 0.74);
+    color: rgba(0, 0, 0, 0.719);
 }
 
 .to-currency {
-    background-color: pink;
+    /*background-color: pink;*/
 
     flex-direction: column;
     width: 40%;
@@ -96,6 +104,9 @@ h5 {
     width: 100%;
 
     padding: 1.8%;
+
+    background-color: rgba(113, 160, 247, 0.74);
+    color: rgba(0, 0, 0, 0.719);
 }
 
 #convert-button {
@@ -103,14 +114,32 @@ h5 {
     margin-right: 5%;
     border-radius: 8px;
     padding: 1.8%;
+
+    background-color: rgba(113, 160, 247, 0.74);
+    color: rgba(0, 0, 0, 0.719);
+    font-weight: bold;
+    font-size: large;
 }
 
 .converted-amount {
-    background-color: lightgreen;
+    /*background-color: lightgreen;*/
 
     margin-left: 5%;
     margin-right: 5%;
     border-radius: 8px;
+
+    background-color: rgba(113, 160, 247, 0.74);
+}
+
+#converted-amount-h {
+    color: rgba(0, 0, 0, 0.719);
+    text-align: center;
+    font-size: xx-large;
+}
+
+#conv-amount-signifier {
+    color: rgb(102, 101, 101);
+    margin-left: 1%;
 }
 
 /* Chrome, Safari, Edge, Opera */
